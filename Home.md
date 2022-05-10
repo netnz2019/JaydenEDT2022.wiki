@@ -1,3 +1,6 @@
+# Jayden's DT Project 2022
+
+
 ## Brief:
 At the start, I planned on doing my project on my hockey tournament but I later decided to change to my family business to create a program that is able to 
 manage the business's employees so I designed my first GUI around managing employees.
