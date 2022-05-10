@@ -17,3 +17,4 @@ My output will display the Employee name, Email, Phone Number, Date of Birth, Em
 My data will be stored in an excel file.
 
 ## GUI First Design:
+![GUI-Template-1 0](https://user-images.githubusercontent.com/104952538/167532820-fde5c5f6-62be-4d57-9125-127787dd3140.png)
