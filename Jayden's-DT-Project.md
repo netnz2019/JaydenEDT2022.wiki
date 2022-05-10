@@ -1,1 +1,19 @@
-Brief
+## Brief:
+At the start, I planned on doing my project on my hockey tournament but I later decided to change to my family business to create a program that is able to 
+manage the business's employees so I designed my first GUI around managing employees.
+
+## Stakeholder:
+The Stakeholders are my parents and my family business IT manager.
+
+## Relevant Implications:
+
+## The Data Input:
+My inputs for employee data will be Employee name, Email, Phone Number, Date of Birth, Employee Wage, Tax Code, Department, and Department Manager.
+
+## The Data Output:
+My output will display the Employee name, Email, Phone Number, Date of Birth, Employee Wage, Tax Code, Department, and Department Manager.
+
+## Data Storage:
+My data will be stored in an excel file.
+
+## GUI First Design:
