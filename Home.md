@@ -9,6 +9,8 @@ manage the business's employees so I designed my first GUI around managing emplo
 The Stakeholders are my parents and my family business IT manager.
 
 ## Relevant Implications:
+# Legal Issues - 
+
 
 ## The Data Input:
 My inputs for employee data will be Employee name, Email, Phone Number, Date of Birth, Employee Wage, Tax Code, Department, and Department Manager.
