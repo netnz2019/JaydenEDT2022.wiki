@@ -9,7 +9,11 @@ manage the business's employees so I designed my first GUI around managing emplo
 The Stakeholders are my parents and my family business IT manager.
 
 ## Relevant Implications:
-# Legal Issues - 
+### Legal Issues - 
+
+### Issues Relating to Privacy -
+
+### End-user Requirements - 
 
 
 ## The Data Input:
