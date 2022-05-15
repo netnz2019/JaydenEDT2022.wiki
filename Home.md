@@ -10,6 +10,7 @@ The Stakeholders are my parents and my family business IT manager.
 
 ## Relevant Implications:
 ### Legal Issues - 
+The legal issues would be that the 
 
 ### Issues Relating to Privacy -
 
