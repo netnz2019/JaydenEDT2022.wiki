@@ -7,6 +7,7 @@ I began my wiki page for my brief by entering the main points or important infor
 
 ***
 
-<img width="1112" alt="Screen Shot 2022-05-16 at 2 37 08 PM" src="https://user-images.githubusercontent.com/104952538/168510669-26d1b046-c3eb-4c97-b788-1a062b74f182.png">
+<img width="1104" alt="Screen Shot 2022-05-16 at 2 48 23 PM" src="https://user-images.githubusercontent.com/104952538/168511590-8802a20e-4935-4b92-9d65-f497a73e355c.png">
+
 
 ## Week 2
