@@ -10,11 +10,13 @@ The Stakeholders are my parents and my family business IT manager.
 
 ## Relevant Implications:
 ### Legal Issues - 
-The legal issues would be that the 
+The legal issues would be that the employee's data and information would be stored with the program so since its personal data it will need to be stored securely so their information doesn't get leaked.
 
-### Issues Relating to Privacy -
+### Issues Relating to Privacy - 
+Quite Similar to the legal issues is being able to store employees' information securely so respect people's privacy and also the legal requirements with dealing with other people's personal information.
 
 ### End-user Requirements - 
+The End-user requirements are really just a program that is simple and easy to use but can manage data efficiently and can either record the data or retract it cleanly and clearly for the employer to utilise.
 
 
 ## The Data Input:
