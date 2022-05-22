@@ -2,21 +2,20 @@
 
 
 ## Brief:
-At the start, I planned on doing my project on my hockey tournament but I later decided to change to my family business to create a program that is able to 
-manage the business's employees so I designed my first GUI around managing employees.
+I have changed my program idea My program will be used to manage a general sports tournament giving easy access to information and data from multiple different sports and their tournaments in the form of a Bracketing Tree layout it will display the sport and also the scores from each played match.
 
 ## Stakeholder:
-The Stakeholders are my parents and my family business IT manager.
+School P.E teacher.
 
 ## Relevant Implications:
 ### Legal Issues - 
-The legal issues would be that the employee's data and information would be stored with the program so since its personal data it will need to be stored securely so their information doesn't get leaked.
+
 
 ### Issues Relating to Privacy - 
-Quite Similar to the legal issues is being able to store employees' information securely so respect people's privacy and also the legal requirements with dealing with other people's personal information.
+
 
 ### End-user Requirements - 
-The End-user requirements are really just a program that is simple and easy to use but can manage data efficiently and can either record the data or retract it cleanly and clearly for the employer to utilise.
+
 
 
 ## The Data Input:
