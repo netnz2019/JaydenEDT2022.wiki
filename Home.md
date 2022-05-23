@@ -2,7 +2,7 @@
 
 
 ## Brief:
-I have changed my program idea My program will be used to manage a general sports tournament giving easy access to information and data from multiple different sports and their tournaments in the form of a Bracketing Tree layout it will display the sport and also the scores from each played match.
+I have changed my program idea twice now first was a hockey tournament management program then I found it difficult to get in contact with my stakeholder so I changed it to an employee management program for my family business but then I was given feedback that it may not meet the requirements of the assessment so I changed it my project again now its back to a sports tournament management program but instead of being directed towards hockey specifically it will be used to manage general sports tournaments giving easy access to information and data from multiple different sports and their tournaments in the form of a Bracketing Tree layout it will display the sport and also the scores from each played match.
 
 ## Stakeholder:
 School P.E teacher.
@@ -19,13 +19,13 @@ School P.E teacher.
 
 
 ## The Data Input:
-My inputs for employee data will be Employee name, Email, Phone Number, Date of Birth, Employee Wage, Tax Code, Department, and Department Manager.
+My inputs for the tournament manager will be the type of sport, team names, players that scored and how many, and the scores for the each match.
 
 ## The Data Output:
-My output will display the Employee name, Email, Phone Number, Date of Birth, Employee Wage, Tax Code, Department, and Department Manager.
+My output will display a Brackets tournament format with the scores of each round and also there will be another page that shows more indepth details about each round e.g. what players scored and how many goals.
 
 ## Data Storage:
 My data will be stored in an excel file.
 
 ## GUI First Design:
-![GUI-Template-1 0](https://user-images.githubusercontent.com/104952538/167532820-fde5c5f6-62be-4d57-9125-127787dd3140.png)
+
