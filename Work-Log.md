@@ -13,3 +13,7 @@ I began my wiki page for my brief by entering the main points or important infor
 ## Week 2
 ### 16/05/2022
 I just finished off writing in the relevant implications into the brief.
+
+## Week 3
+### 24/05/2022
+I have changed my project again and I had began 
