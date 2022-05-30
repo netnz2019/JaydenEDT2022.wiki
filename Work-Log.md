@@ -17,6 +17,8 @@
 -I just finished off writing in the relevant implications into the brief.-
 
 ***
+# Project Change
+***
 
 ## Week 3
 ### 24/05/2022
