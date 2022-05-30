@@ -29,5 +29,10 @@ I have finished my sketch-up design of my GUI and I also got in touch with my st
 
 <img width="1095" alt="Screen Shot 2022-05-31 at 9 39 11 AM" src="https://user-images.githubusercontent.com/104952538/171061757-80f5e61c-f347-45fa-b295-6e03a9f6f31e.png">
 
+***
+
+## Week 4
+### 31/05/2022
+I have Started designing the GUI layout of my program in netbeans
 
 
