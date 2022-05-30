@@ -22,5 +22,12 @@
 
 ## Week 3
 ### 24/05/2022
-I have changed my project again and I had begun working on the brief for my new project the Tournament manager I have created a sketch-up design of what I would like my new program to look like.
+I have changed my project again and I had begun working on the brief for my new project the Tournament manager I have started a sketch-up design of what I would like my new program to look like.
+
+### 25/05/2022
+I have finished my sketch-up design of my GUI and I also got in touch with my stakeholder to propose the project and show the sketch-up.
+
+<img width="1095" alt="Screen Shot 2022-05-31 at 9 39 11 AM" src="https://user-images.githubusercontent.com/104952538/171061757-80f5e61c-f347-45fa-b295-6e03a9f6f31e.png">
+
+
 
