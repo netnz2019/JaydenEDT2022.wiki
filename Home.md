@@ -5,7 +5,7 @@
 I have changed my program idea twice now first was a hockey tournament management program then I found it difficult to get in contact with my stakeholder so I changed it to an employee management program for my family business but then I was given feedback that it may not meet the requirements of the assessment so I changed it my project again now its back to a sports tournament management program but instead of being directed towards hockey specifically it will be used to manage general sports tournaments giving easy access to information and data from multiple different sports and their tournaments in the form of a Bracketing Tree layout it will display the sport and also the scores from each played match.
 
 ## Stakeholder:
-School P.E teacher.
+School P.E teacher. 
 
 ## Relevant Implications:
 ### Legal Issues - 
@@ -19,10 +19,10 @@ School P.E teacher.
 
 
 ## The Data Input:
-My inputs for the tournament manager will be the type of sport, team names, players that scored and how many, and the scores for the each match.
+My inputs for the tournament manager will be the type of sport, team names, players that scored and how many, and the scores for each match.
 
 ## The Data Output:
-My output will display a Brackets tournament format with the scores of each round and also there will be another page that shows more indepth details about each round e.g. what players scored and how many goals.
+My output will display a Brackets tournament format with the scores of each round and also there will be another page that shows more in-depth details about each round e.g. what players scored and how many goals.
 
 ## Data Storage:
 My data will be stored in an excel file.
