@@ -9,7 +9,7 @@
 
 ***
 
-<img width="900" alt="Screen Shot 2022-05-16 at 2 48 23 PM" src="https://user-images.githubusercontent.com/104952538/168511590-8802a20e-4935-4b92-9d65-f497a73e355c.png">
+<img width="1000" alt="Screen Shot 2022-05-16 at 2 48 23 PM" src="https://user-images.githubusercontent.com/104952538/168511590-8802a20e-4935-4b92-9d65-f497a73e355c.png">
 
 ***
 
@@ -30,7 +30,7 @@ I have finished my sketch-up design of my GUI and I also got in touch with my st
 
 ***
 
-<img width="1095" alt="Screen Shot 2022-05-31 at 9 39 11 AM" src="https://user-images.githubusercontent.com/104952538/171061757-80f5e61c-f347-45fa-b295-6e03a9f6f31e.png">
+<img width="1000" alt="Screen Shot 2022-05-31 at 9 39 11 AM" src="https://user-images.githubusercontent.com/104952538/171061757-80f5e61c-f347-45fa-b295-6e03a9f6f31e.png">
 
 ***
 
