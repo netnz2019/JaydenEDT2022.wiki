@@ -8,10 +8,10 @@ I have changed my program idea twice now first was a hockey tournament managemen
 School P.E teacher. 
 
 ## Relevant Implications:
-### Legal Issues - 
+### Issues relating to usability - 
 
 
-### Issues Relating to Privacy - 
+### Issues relating to functionality - 
 
 
 ### End-user Requirements - 
