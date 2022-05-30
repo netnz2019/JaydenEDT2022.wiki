@@ -14,10 +14,10 @@
 
 ## -Week 2-
 ### -16/05/2022-
--I just finished off writing in the relevant implications into the brief.-
+-I just finished writing the relevant implications into the brief.-
 
 ***
-# Project Change
+# Project Change - Tournament Manager
 ***
 
 ## Week 3
