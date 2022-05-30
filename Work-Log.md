@@ -22,5 +22,5 @@
 
 ## Week 3
 ### 24/05/2022
-I have changed my project again and I had began 
+I have changed my project again and I had begun working on the brief for my new project the Tournament manager I have created a sketch up design on what i would like my new program to look like 
 
