@@ -33,6 +33,6 @@ I have finished my sketch-up design of my GUI and I also got in touch with my st
 
 ## Week 4
 ### 31/05/2022
-I have Started designing the GUI layout of my program in netbeans
+I have started designing the GUI layout of my program in netbeans
 
 
