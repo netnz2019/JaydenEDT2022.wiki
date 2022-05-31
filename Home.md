@@ -6,16 +6,17 @@ I have changed my program idea twice now first was a hockey tournament managemen
 
 ## Stakeholder:
 School P.E teacher. 
+Opinion on GUI - Thinks it looks simple and easy to use.
 
 ## Relevant Implications:
 ### Issues relating to usability - 
-
+My GUI needs to be easy to use and simple to understand so both students and teachers are able to use the program depending on if it's a student-driven tournament or teacher-driven.
 
 ### Issues relating to functionality - 
-
+The program must function efficiently and easily so it can be used in a hurry if needed.
 
 ### End-user Requirements - 
-
+The end-user requirements need a simple and easy-to-use GUI and program so the user can set up and manage a tournament easily and efficiently.
 
 
 ## The Data Input:
