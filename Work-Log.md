@@ -38,4 +38,13 @@ I have finished my sketch-up design of my GUI and I also got in touch with my st
 ### 31/05/2022
 I have started designing the GUI layout of my program in Netbeans
 
+## Week 5
+Was sick and didn't get any work done.
+
+## Week 6
+### 15/06/2022
+I have inserted my Labels, Buttons and ComboBoxes etc into my program on Netbeans in the layout I want it and I also 
+
+
+
 
