@@ -37,6 +37,8 @@ I have finished my sketch-up design of my GUI and I also got in touch with my st
 ## Week 4
 N/A
 
+
+
 ## Week 5
 ### 31/05/2022
 I have started designing the GUI layout of my program in Netbeans
