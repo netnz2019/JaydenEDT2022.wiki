@@ -7,7 +7,6 @@
 ### -10/05/2022-
 -I began my wiki page for my brief by entering the main points or important information that would go into the design and programming side of the project but I had left out the relevant implications to do another day.-
 
-***
 
 <img width="1000" alt="Screen Shot 2022-05-16 at 2 48 23 PM" src="https://user-images.githubusercontent.com/104952538/168511590-8802a20e-4935-4b92-9d65-f497a73e355c.png">
 
@@ -28,7 +27,6 @@ I have changed my project again and I had begun working on the brief for my new 
 ### 25/05/2022
 I have finished my sketch-up design of my GUI and I also got in touch with my stakeholder to propose the project and show the sketch-up.
 
-***
 
 <img width="1000" alt="Screen Shot 2022-05-31 at 9 39 11 AM" src="https://user-images.githubusercontent.com/104952538/171061757-80f5e61c-f347-45fa-b295-6e03a9f6f31e.png">
 
