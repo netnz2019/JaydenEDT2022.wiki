@@ -1,5 +1,3 @@
-
-***
 ## -Week 1-
 ### -09/05/2022-
 -I created the first sketch-up design of what I would like my program to look like graphically and I haven't made any changes to it to try and improve the design without getting any feedback from stakeholders or friends.-
