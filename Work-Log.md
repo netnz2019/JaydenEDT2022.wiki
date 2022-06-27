@@ -48,11 +48,15 @@ N/A
 
 ## Week 7
 ### 15/06/2022
-I have inserted my Labels, Buttons, ComboBoxes, etc into my program on Netbeans in the layout I want it and I also had another meeting with my stakeholder and he suggested to change the setup tournament page to make it easier to setup the tournament.
+I have inserted my Labels, Buttons, ComboBoxes, etc into my program on Netbeans in the layout I want and I also had another meeting with my stakeholder and he suggested changing the setup tournament page to make it easier to set up the tournament.
 
 ***
 
 ## Week 8
+
+***
+
+## Week 9
 
 
 
