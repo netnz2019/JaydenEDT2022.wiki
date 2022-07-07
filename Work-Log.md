@@ -48,7 +48,7 @@ N/A
 
 ## Week 7
 ### 15/06/2022
-I have inserted my Labels, Buttons, ComboBoxes, etc into my program on Netbeans in the layout I want and I also had another meeting with my stakeholder and he suggested changing the setup tournament page to make it easier to set up the tournament.
+I have inserted my Labels, Buttons, ComboBoxes, etc into my program on Netbeans in the layout I want. I also had another meeting with my stakeholder and he suggested changing the setup tournament page to make it easier to set up the tournament.
 
 ***
 
@@ -58,7 +58,12 @@ N/A
 ***
 
 ## Week 9
-I have changed from trying to overlay 
+I have changed from trying to overlay labels to display the tournament tree I've just gone with using Jtextfields with fixed sizes and I'm going to use Java 2D graphics to draw lines between each game to the next round to make it a bit more aesthetically pleasing to look at.
+
+***
+
+## Week 10
+I have finished creating and renaming all the Jtextfields and have done a simple test of transferring text from the setup tournament page text fields to the text fields on the view tournament page.
 
 
 
