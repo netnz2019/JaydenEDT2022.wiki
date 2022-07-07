@@ -63,7 +63,7 @@ I have changed from trying to overlay labels to display the tournament tree I've
 ***
 
 ## Week 10
-I have finished creating and renaming all the Jtextfields and have done a simple test of transferring text from the setup tournament page text fields to the text fields on the view tournament page.
+I have finished creating and renaming all the Jtextfields and have done a simple test of transferring text from the setup tournament page text fields to the text fields on the view tournament page. Now I am currently trying to append the text from the text fields on the setup tournament page via a button.
 
 
 
