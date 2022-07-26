@@ -7,10 +7,10 @@ I have changed my program idea twice now first was a hockey tournament managemen
 ## Stakeholder:
 School P.E teacher. 
 
-Meet 1
+Meet 1 -
 Opinion on GUI - Thinks it looks simple and easy to use.
 
-Meet 2
+Meet 2 -
 He suggested changing the setup tournament page to make it easier to set up the tournament.
 
 ## Relevant Implications:
