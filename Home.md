@@ -11,7 +11,7 @@ Meet 1
 Opinion on GUI - Thinks it looks simple and easy to use.
 
 Meet 2
-
+He suggested changing the setup tournament page to make it easier to set up the tournament.
 
 ## Relevant Implications:
 ### Issues relating to usability - 
