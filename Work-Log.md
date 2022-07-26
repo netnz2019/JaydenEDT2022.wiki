@@ -74,8 +74,9 @@ Holidays
 ***
 
 ## Week 13
-I have gotten my setup tournament page to be able to clear an ArrayList then append the team names that are entered into the text fields into the ArrayList then taking the content that is within the ArrayList and clearing the CSV file then writing the ArrayList content into the CSV file then I make a form of error prevention by adding if statements and else if statements to produce and error if a sport is not select it displays an error message.
+I have gotten my setup tournament page to be able to clear an ArrayList then append the team names that are entered into the text fields into the ArrayList then taking the content that is within the ArrayList and erasing the CSV file previous content then writing the ArrayList content into the CSV file then I make a form of error prevention by adding if statements and else if statements to produce an error if a sport is not select it displays an error message.
 
+But now I have encountered a problem with my program where it is unable to run and it gives me an error message - Exception in thread "main" java.lang.StackOverflowError - and some other errors and I am currently trying to fix it.
 
 
 
