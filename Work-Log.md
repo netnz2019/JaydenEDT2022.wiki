@@ -19,11 +19,7 @@
 ***
 
 ## Week 3
-### 24/05/2022
-I have changed my project again and I had begun working on the brief for my new project the Tournament manager I have started a sketch-up design of what I would like my new program to look like.
-
-### 25/05/2022
-I have finished my sketch-up design of my GUI and I also got in touch with my stakeholder to propose the project and show the sketch-up.
+I have changed my project again and I had begun working on the brief for my new project the Tournament manager I have started a sketch-up design of what I would like my new program to look like. I have finished my sketch-up design of my GUI and I also got in touch with my stakeholder to propose the project and show the sketch-up.
 
 
 <img width="1000" alt="Screen Shot 2022-05-31 at 9 39 11 AM" src="https://user-images.githubusercontent.com/104952538/171061757-80f5e61c-f347-45fa-b295-6e03a9f6f31e.png">
@@ -36,7 +32,6 @@ N/A
 ***
 
 ## Week 5
-### 31/05/2022
 I have started designing the GUI layout of my program in Netbeans
 
 ***
@@ -47,7 +42,6 @@ N/A
 ***
 
 ## Week 7
-### 15/06/2022
 I have inserted my Labels, Buttons, ComboBoxes, etc into my program on Netbeans in the layout I want. I also had another meeting with my stakeholder and he suggested changing the setup tournament page to make it easier to set up the tournament.
 
 ***
