@@ -6,7 +6,12 @@ I have changed my program idea twice now first was a hockey tournament managemen
 
 ## Stakeholder:
 School P.E teacher. 
+
+Meet 1
 Opinion on GUI - Thinks it looks simple and easy to use.
+
+Meet 2
+
 
 ## Relevant Implications:
 ### Issues relating to usability - 
