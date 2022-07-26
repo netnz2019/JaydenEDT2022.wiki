@@ -36,4 +36,5 @@ My data will be stored in an CSV file.
 ## GUI Design:
 
 Initial GUI design:
+
 ![GUI-Template-2 0](https://user-images.githubusercontent.com/104952538/169913319-41eef790-bea9-4568-be77-5898bc7eb4c4.png)
