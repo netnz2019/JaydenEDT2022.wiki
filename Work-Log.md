@@ -69,6 +69,19 @@ I have finished creating and renaming all the Jtextfields and have done a simple
 
 ***
 
+## Week 11
+Holidays
+
+***
+
+## Week 12
+Holidays
+
+***
+
+## Week 13
+I have gotten my setup tournament page to be able to clear an ArrayList then append the team names that are entered into the text fields into the ArrayList then taking the content that is within the ArrayList and clearing the CSV file then writing the ArrayList content into the CSV file then I make a form of error prevention by adding if statements and else if statements to produce and error if a sport is not select it displays an error message.
+
 
 
 
