@@ -83,12 +83,15 @@ But now I have encountered a problem with my program where it is unable to run a
 <img width="347" alt="Screen Shot 2022-08-08 at 12 25 49 PM" src="https://user-images.githubusercontent.com/104952538/183317742-1dab551c-1738-4c26-b14a-535d75a22496.png">
 <img width="548.5" alt="Screen Shot 2022-08-08 at 1 08 24 PM" src="https://user-images.githubusercontent.com/104952538/183319784-76642b6c-5b6c-4231-b0ae-6a4ae978841b.png">
 
-
+***
 
 ## Week 14
 I have fixed my problem with my program and I have finalized my previous goal of taking the teams entered into the textfields on the setup tournament page and writing them into a CSV file then also being able to read the file and display the names in my view tournament page. Now I am working on being able to write the teams scores and the winners of each games and rounds using objects and arraylists and I am planning on formatting it as "Round Number, Team 1, Team 1 score, Team 2, Team 2 score, Winner, Winner score" inside my CSV file and will be laid out like that for each game.
 
 3rd Stakeholder Meeting - He suggested getting rid of the individual player's goals on the enter results page to make it easier but could be something to add in later.
+
+<img width="375" alt="Screen Shot 2022-08-08 at 1 13 18 PM" src="https://user-images.githubusercontent.com/104952538/183320093-3d8e3e07-8f1c-4e2d-a696-4b34a2cb454c.png">
+
 
 
 
