@@ -78,9 +78,9 @@ I have gotten my setup tournament page to be able to clear an ArrayList then app
 
 But now I have encountered a problem with my program where it is unable to run and it gives me an error message - Exception in thread "main" java.lang.StackOverflowError - and some other errors and I am currently trying to fix it.
 
-<img width="788" alt="Screen Shot 2022-08-08 at 12 25 16 PM" src="https://user-images.githubusercontent.com/104952538/183317736-1e56b56b-dd09-40d1-ad9f-3ebf6b4780ce.png">
-<img width="786" alt="Screen Shot 2022-08-08 at 12 25 33 PM" src="https://user-images.githubusercontent.com/104952538/183317741-bf2180b8-2073-43c3-b54d-1ce66b649aef.png">
-<img width="694" alt="Screen Shot 2022-08-08 at 12 25 49 PM" src="https://user-images.githubusercontent.com/104952538/183317742-1dab551c-1738-4c26-b14a-535d75a22496.png">
+<img width="394" alt="Screen Shot 2022-08-08 at 12 25 16 PM" src="https://user-images.githubusercontent.com/104952538/183317736-1e56b56b-dd09-40d1-ad9f-3ebf6b4780ce.png">
+<img width="393" alt="Screen Shot 2022-08-08 at 12 25 33 PM" src="https://user-images.githubusercontent.com/104952538/183317741-bf2180b8-2073-43c3-b54d-1ce66b649aef.png">
+<img width="347" alt="Screen Shot 2022-08-08 at 12 25 49 PM" src="https://user-images.githubusercontent.com/104952538/183317742-1dab551c-1738-4c26-b14a-535d75a22496.png">
 
 
 ## Week 14
