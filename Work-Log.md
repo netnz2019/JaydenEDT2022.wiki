@@ -78,6 +78,9 @@ I have gotten my setup tournament page to be able to clear an ArrayList then app
 
 But now I have encountered a problem with my program where it is unable to run and it gives me an error message - Exception in thread "main" java.lang.StackOverflowError - and some other errors and I am currently trying to fix it.
 
+## Week 14
+I have fixed my problem with my program and I have completed my previous goal of taking the teams entered into the textfields on the setup tournament page and writing them into a CSV file then also being able to read the file and display the names in my view tournament page. Now I am working on being able to write the teams scores and the winners of each games and rounds using objects and arraylists and i am planning on formatting it as "Round Number, Team 1, Team 1 score, Team 2, Team 2 score, Winner, Winner score" inside my CSV file and will be laid out like that for each game.
+
 
 
 
