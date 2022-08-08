@@ -13,6 +13,9 @@ Opinion on GUI - Thinks it looks simple and easy to use.
 Meet 2 -
 He suggested changing the setup tournament page to make it easier to set up the tournament.
 
+Meet 3 -
+He suggested getting rid of the individual player's goals on the enter results page to make it easier but could be something to add in later. 
+
 ## Relevant Implications:
 ### Issues relating to usability - 
 My GUI needs to be easy to use and simple to understand so both students and teachers are able to use the program depending on if it's a student-driven tournament or teacher-driven.
