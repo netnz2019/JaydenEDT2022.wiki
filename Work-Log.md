@@ -84,7 +84,9 @@ But now I have encountered a problem with my program where it is unable to run a
 
 
 ## Week 14
-I have fixed my problem with my program and I have finalized my previous goal of taking the teams entered into the textfields on the setup tournament page and writing them into a CSV file then also being able to read the file and display the names in my view tournament page. Now I am working on being able to write the teams scores and the winners of each games and rounds using objects and arraylists and i am planning on formatting it as "Round Number, Team 1, Team 1 score, Team 2, Team 2 score, Winner, Winner score" inside my CSV file and will be laid out like that for each game.
+I have fixed my problem with my program and I have finalized my previous goal of taking the teams entered into the textfields on the setup tournament page and writing them into a CSV file then also being able to read the file and display the names in my view tournament page. Now I am working on being able to write the teams scores and the winners of each games and rounds using objects and arraylists and I am planning on formatting it as "Round Number, Team 1, Team 1 score, Team 2, Team 2 score, Winner, Winner score" inside my CSV file and will be laid out like that for each game.
+
+3rd Stakeholder Meeting - He suggested getting rid of the individual player's goals on the enter results page to make it easier but could be something to add in later.
 
 
 
