@@ -95,10 +95,10 @@ I have fixed my problem with my program and I have finalized my previous goal of
 ***
 
 ## Week 15
-I have finished the majority of my program I have fixed all most of the problems that I was having in the previous week
+I have finished the majority of my program finished I have fixed almost all of the problems that I was having in the previous week and I am nearing completion of my Project.
 
 ## Week 16 to 18
-
+I have spent the last couple of weeks just fixing slight bugs and tweaking the program to run slightly better or more user-friendly. But My program is officially complete and meets the requirements of the standard some other quality-of-life fixes can be done but are not necessary for the program to function. Then for the write-up, I will finish my relevant implication paragraphs and do testing/error testing. 
 
 
 
