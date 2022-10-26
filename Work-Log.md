@@ -95,6 +95,9 @@ I have fixed my problem with my program and I have finalized my previous goal of
 ***
 
 ## Week 15
+I have finished the majority of my program I have fixed all most of the problems that I was having in the previous week
+
+## Week 16 to 18
 
 
 
