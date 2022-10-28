@@ -16,15 +16,16 @@ He suggested changing the setup tournament page to make it easier to set up the 
 Meet 3 -
 He suggested getting rid of the individual player's goals on the enter results page to make it easier but could be something to add in later. 
 
+
 ## Relevant Implications:
 ### Issues relating to usability - 
-My GUI needs to be easy to use and simple to understand so both students and teachers are able to use the program depending on if it's a student-driven tournament or teacher-driven.
+The issues relating to usability is that I wanted it to be easy to use to program because the targeted users are a wide range of people and they all will have different skill levels, especially with technology because it targeted at both students and teachers so it needs to be easy enough to understand by both teachers and students so both can use it.
 
 ### Issues relating to functionality - 
-The program must function efficiently and easily so it can be used in a hurry if needed.
+The issues relating to functionality is that it needs to be able to function efficiently and with minimal user input 
 
 ### End-user Requirements - 
-The end-user requirements need a simple and easy-to-use GUI and program so the user can set up and manage a tournament easily and efficiently.
+
 
 
 ## The Data Input:
@@ -34,7 +35,7 @@ My inputs for the tournament manager will be the type of sport, team names, play
 My output will display a Brackets tournament format with the scores of each round and also there will be another page that shows more in-depth details about each round e.g. what players scored and how many goals.
 
 ## Data Storage:
-My data will be stored in an CSV file.
+My data will be stored in a CSV file.
 
 ## GUI Design:
 
