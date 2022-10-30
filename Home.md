@@ -43,6 +43,6 @@ Initial GUI design:
 
 ![GUI-Template-2 0](https://user-images.githubusercontent.com/104952538/169913319-41eef790-bea9-4568-be77-5898bc7eb4c4.png)
 
-#Conclusion
+# Conclusion
 
 ## Final GUI Design
