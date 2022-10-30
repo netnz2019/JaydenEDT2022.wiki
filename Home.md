@@ -38,7 +38,7 @@ My inputs for the tournament manager will be the type of sport, team names, play
 My output will display a Brackets tournament format with the scores of each round and also there will be another page that shows more in-depth details about each round e.g. what players scored and how many goals.
 
 ## Data Storage:
-My data will be stored in a CSV file.
+My data will be stored in a CSV file and also a serialized file 
 
 ## GUI Design:
 
@@ -46,13 +46,7 @@ Initial GUI design:
 
 ![GUI-Template-2 0](https://user-images.githubusercontent.com/104952538/169913319-41eef790-bea9-4568-be77-5898bc7eb4c4.png)
 
-# Conclusion
 
-## Final GUI Design
-<img width="406" alt="View Tour Final" src="https://user-images.githubusercontent.com/104952538/198906196-db723e12-66b3-46fd-9c64-c89d937a1bfe.png">
-<img width="405.5" alt="View Results Final" src="https://user-images.githubusercontent.com/104952538/198906192-4b419bbd-25fb-44d5-b78e-62d39ce0f2a5.png">
-<img width="407.5" alt="Enter Results Final" src="https://user-images.githubusercontent.com/104952538/198906193-5c0dadc0-ed9e-40c9-be8a-bf3ef6b1f99d.png">
-<img width="404" alt="Setup Tour Final" src="https://user-images.githubusercontent.com/104952538/198906190-a07e97db-d922-4fba-b789-924c75e5f3a4.png">
 
 
 
