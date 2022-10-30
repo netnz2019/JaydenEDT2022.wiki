@@ -14,7 +14,10 @@ Meet 2 -
 He suggested changing the setup tournament page to make it easier to set up the tournament.
 
 Meet 3 -
-He suggested getting rid of the individual player's goals on the enter results page to make it easier but could be something to add in later. 
+He suggested getting rid of the individual player's goals on the enter results page to make it easier but could be something to add in later.
+
+Final Meet 4 -
+I showed my stakeholder the final outcome of my program and he said the program runs well and is easy to understand for him but he would make one change to the enter results page to get rid of the winner name and winner score enter boxes and do it automatically.
 
 
 ## Relevant Implications:
@@ -25,7 +28,7 @@ Usability is important because your program needs to be usable for someone that 
 The functionality is important because the program needs to be able to function and needs to do any calculations or any information stored safely and efficiently if the program cannot do these things the need for the program or effectiveness of the program would diminish because the program would become not as useful. But I would say I have addressed the functionality needs by thoroughly working on error prevention and easy-flowing code so there would be less chance of something going wrong. I think I have addressed it effectively because I have tested my program my error prevention had worked and haven't found anything that goes wrong when running the program.
 
 ### End-user Requirements - 
-
+The End-user requirements are important because if the program doesn't meet the end user's needs then it makes the program close to useless because the end-user won't be able to use the program for its intended purpose. So I have addressed this by having multiple stakeholder meetings where I would show my stakeholder my program and what I have done and what I planned to do and received feedback from the stakeholder so he has an influence on the final outcome and so it meets his needs. I would say I would of addressed this effectively because on my final stakeholder meeting I showed him the final outcome and he agreed it fitted all his needs he still had some feedback on what would improve the program but otherwise it meets his needs.
 
 
 ## The Data Input:
