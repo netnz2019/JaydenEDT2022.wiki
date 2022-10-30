@@ -19,10 +19,10 @@ He suggested getting rid of the individual player's goals on the enter results p
 
 ## Relevant Implications:
 ### Issues relating to usability - 
-The issues relating to usability is that I wanted it to be easy to use to program because the targeted users are a wide range of people and they all will have different skill levels, especially with technology because it targeted at both students and teachers so it needs to be easy enough to understand by both teachers and students so both can use it.
+Usability is important because your program needs to be usable for someone that is not familiar with the program so it's easy to learn a understand how it works I have addressed that by making it an easy to use to program by making the user interactable components to a minimum because if your program is cluttered with multiple buttons etc it would make it difficult to use. And I would consider it to be effective because when showing the program to my stakeholder he said it was simple enough for him to understand and found it easy to use.
 
 ### Issues relating to functionality - 
-The issues relating to functionality is that it needs to be able to function efficiently and with minimal user input 
+The functionality is important because the program needs to be able to function and needs to do any calculations or any information stored safely and efficiently if the program cannot do these things the need for the program or effectiveness of the program would diminish because the program would become not as useful. But I would say I have addressed the functionality needs by thoroughly working on error prevention and easy-flowing code so there would be less chance of something going wrong. I think I have addressed it effectively because I have tested my program my error prevention had worked and haven't found anything that goes wrong when running the program.
 
 ### End-user Requirements - 
 
@@ -46,3 +46,10 @@ Initial GUI design:
 # Conclusion
 
 ## Final GUI Design
+<img width="406" alt="View Tour Final" src="https://user-images.githubusercontent.com/104952538/198906196-db723e12-66b3-46fd-9c64-c89d937a1bfe.png">
+<img width="405.5" alt="View Results Final" src="https://user-images.githubusercontent.com/104952538/198906192-4b419bbd-25fb-44d5-b78e-62d39ce0f2a5.png">
+<img width="407.5" alt="Enter Results Final" src="https://user-images.githubusercontent.com/104952538/198906193-5c0dadc0-ed9e-40c9-be8a-bf3ef6b1f99d.png">
+<img width="404" alt="Setup Tour Final" src="https://user-images.githubusercontent.com/104952538/198906190-a07e97db-d922-4fba-b789-924c75e5f3a4.png">
+
+
+
