@@ -90,12 +90,14 @@ I have fixed my problem with my program and I have finalized my previous goal of
 
 3rd Stakeholder Meeting - He suggested getting rid of the individual player's goals on the enter results page to make it easier but could be something to add in later.
 
-<img width="375" alt="Screen Shot 2022-08-08 at 1 13 18 PM" src="https://user-images.githubusercontent.com/104952538/183320093-3d8e3e07-8f1c-4e2d-a696-4b34a2cb454c.png">
-
 ***
 
 ## Week 15
 I have finished the majority of my program finished I have fixed almost all of the problems that I was having in the previous week and I am nearing completion of my Project.
+
+I also acted on the feedback that was given by my stakeholder that was mentioned in my last work log week where I got rid of the individual player goals.
+
+<img width="375" alt="Screen Shot 2022-08-08 at 1 13 18 PM" src="https://user-images.githubusercontent.com/104952538/183320093-3d8e3e07-8f1c-4e2d-a696-4b34a2cb454c.png">
 
 ## Week 16 to 18
 I have spent the last couple of weeks just fixing slight bugs and tweaking the program to run slightly better or more user-friendly. But My program is officially complete and meets the requirements of the standard some other quality-of-life fixes can be done but are not necessary for the program to function. Then for the write-up, I will finish my relevant implication paragraphs and do testing/error testing. 
