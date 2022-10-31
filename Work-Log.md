@@ -102,6 +102,7 @@ I also acted on the feedback that was given by my stakeholder that was mentioned
 ## Week 16 to 18
 I have spent the last couple of weeks just fixing slight bugs and tweaking the program to run slightly better or more user-friendly. But My program is officially complete and meets the requirements of the standard some other quality-of-life fixes can be done but are not necessary for the program to function. Then for the write-up, I will finish my relevant implication paragraphs and do testing/error testing. 
 
+<img width="709.5" alt="Screen Shot 2022-10-31 at 2 38 51 PM" src="https://user-images.githubusercontent.com/104952538/198914277-b002b792-2db1-4123-b8d2-d5344de40c57.png">
 
 
 
