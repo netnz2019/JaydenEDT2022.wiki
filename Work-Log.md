@@ -100,10 +100,19 @@ I also acted on the feedback that was given by my stakeholder that was mentioned
 <img width="375" alt="Screen Shot 2022-08-08 at 1 13 18 PM" src="https://user-images.githubusercontent.com/104952538/183320093-3d8e3e07-8f1c-4e2d-a696-4b34a2cb454c.png">
 
 ## Week 16 to 18
-I have spent the last couple of weeks just fixing slight bugs and tweaking the program to run slightly better or more user-friendly. But My program is officially complete and meets the requirements of the standard some other quality-of-life fixes can be done but are not necessary for the program to function. Then for the write-up, I will finish my relevant implication paragraphs and do testing/error testing. 
+I have spent the last couple of weeks just fixing slight bugs and tweaking the program to run slightly better or more user-friendly. But My program is officially complete and meets the requirements of the standard some other quality-of-life fixes can be done but are not necessary for the program to function. Then for the write-up, I will finish my relevant implication paragraphs and do testing/error testing.
+
+
+## Week 19 
+I have finished my relevant implications and all my stakeholder meetings, and I'm currently finishing off my conclusion the only thing I need to start now is recording my program working and running as well as showing my error prevention. I have finished off my program with about 58 commits to GitHub as shown in the image below as well as an image of my kanban board showing the last 2 tasks i need to complete which is my conclusion and recording.
 
 <img width="709.5" alt="Screen Shot 2022-10-31 at 2 38 51 PM" src="https://user-images.githubusercontent.com/104952538/198914277-b002b792-2db1-4123-b8d2-d5344de40c57.png">
+<img width="893" alt="Screen Shot 2022-10-31 at 2 40 52 PM" src="https://user-images.githubusercontent.com/104952538/198914831-04ee5ced-f2aa-4632-9754-e6aa3bf0dd72.png">
 
+
+***
+Project Complete
+ 
 
 
 
